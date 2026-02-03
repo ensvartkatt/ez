@@ -1,0 +1,10 @@
+{
+  "@odata.deltaLink": "https://graph.microsoft.com/v1.0/servicePrincipals/delta?$deltatoken=sample",
+  "value": [
+    {
+      "appDisplayName": "CRM Sync",
+      "createdDateTime": "2024-05-01T10:30:00Z",
+      "appRoles": [{"value": "Mail.ReadWrite"}]
+    }
+  ]
+}

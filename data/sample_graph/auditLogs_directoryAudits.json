@@ -1,0 +1,15 @@
+{
+  "@odata.deltaLink": "https://graph.microsoft.com/v1.0/auditLogs/directoryAudits/delta?$deltatoken=sample",
+  "value": [
+    {
+      "activityDisplayName": "Add member to role",
+      "activityDateTime": "2024-05-01T10:20:00Z",
+      "initiatedBy": {"user": {"userPrincipalName": "security@company.com"}},
+      "ipAddress": "2.2.2.2",
+      "location": {"countryOrRegion": "SE"},
+      "targetResources": [
+        {"type": "Role", "displayName": "Global Administrator"}
+      ]
+    }
+  ]
+}

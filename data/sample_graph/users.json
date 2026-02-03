@@ -1,0 +1,11 @@
+{
+  "@odata.deltaLink": "https://graph.microsoft.com/v1.0/users/delta?$deltatoken=sample",
+  "value": [
+    {
+      "userPrincipalName": "admin@company.com",
+      "isAdmin": true,
+      "mfaEnabled": false,
+      "lastPasswordChangeDateTime": "2024-05-01T10:40:00Z"
+    }
+  ]
+}
